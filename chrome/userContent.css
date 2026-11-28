@@ -31,9 +31,28 @@
       color: black !important;
     }
   }  
-
 }
-/* Change Icon and Wordmark on Private Window Home Page */
+
+/* Change icon on about:config page */
+@-moz-document url(about:config) {
+  .config-background {
+    background: url("icons/dragon.png") no-repeat !important;
+  }
+}
+
+/* Change icon on Settings page */
+@-moz-document url(about:preferences) {
+  .page-nav-heading-wrapper {
+    & > .logo {
+      height: 38px !important;
+      width: 38px !important;
+      background: url("icons/firefox.png") no-repeat center !important;
+      background-size: 36px !important;    
+    }
+  }
+}
+
+/* Change Icon and Wordmark on Private Window Home Page 
 @-moz-document url(about:privatebrowsing){
   body {
     background-color: #4E268E;
@@ -61,27 +80,7 @@
   --content-search-handoff-ui-color: black !important;
   --content-search-handoff-ui-fill: black !important;
   }  
-}
-
-/* Change icon on about:config page */
-@-moz-document url(about:config) {
-  .config-background {
-    background: url("icons/dragon.png") no-repeat !important;
-  }
-}
-
-/* Change icon on Settings page */
-@-moz-document url(about:preferences) {
-  .page-nav-heading-wrapper {
-    & > .logo {
-      height: 38px !important;
-      width: 38px !important;
-      background: url("icons/firefox.png") no-repeat center !important;
-      background-size: 36px !important;    
-    }
-  }
-}
-
+}*/
 
 /*.personalizeButtonWrapper {display: none !important;}*/
 

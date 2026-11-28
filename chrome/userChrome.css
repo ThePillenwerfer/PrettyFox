@@ -5,11 +5,29 @@
   color-scheme: light !important;
 }
 
-/* Increase font size and make Tabs and other buttons less rounded */
+/* Increase font size and mitigate Nova bollocks */
 :root {
   font-size: 13pt !important;
-  --border-radius-medium: 2px !important; 
+  --tab-border-radius: 2px !important;
+  --urlbar-border-radius: 2px !important;
+  --urlbar-basic-component-size: 24px !important;
+  --toolbarbutton-border-radius: 2px !important;
+  --menuitem-border-radius: 4px !important;
+  --bookmark-block-padding: 4px !important;
+  --panel-border-radius: 4px !important;
 } 
+.tab-content {
+   padding: var(--tab-padding-inline) !important;
+}  
+.tab-label {
+   padding-top: 1px !important;
+}
+.urlbar-input-container {
+  padding: 2px 6px!important;
+}  
+.urlbarView-row-inner {
+  padding-block: 0 !important;
+}
 
 /* Reduce space between entries on pop-up menus */ 
 menupopup :is(menu, menuitem), .subviewbutton {
