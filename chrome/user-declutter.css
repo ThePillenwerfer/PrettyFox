@@ -66,6 +66,7 @@
   #context-selectall,
   #context-viewsource,
   #context-sep-screenshots,
+  #context-use-mini-window,
 
 /* Get rid of crap on right-click Link */
   menu[label="Open in New Container Tab"],

@@ -15,6 +15,7 @@
   --menuitem-border-radius: 4px !important;
   --bookmark-block-padding: 4px !important;
   --panel-border-radius: 4px !important;
+  --border-radius-large: 2px !important;
 } 
 .tab-content {
    padding: var(--tab-padding-inline) !important;

@@ -1,4 +1,3 @@
-
 /* Change the logo on the New Tab pages */
 @-moz-document url(about:newtab), url(about:home) { 
   .logo-and-wordmark-wrapper,
@@ -52,7 +51,24 @@
   }
 }
 
-/* Change Icon and Wordmark on Private Window Home Page 
+/* Change Private Window Home Page */
+@-moz-document url(about:privatebrowsing){
+  body {
+    --background-color-canvas: light-dark(var(--color-gray-0), #4E268E);
+  }  
+  :root {
+    --border-radius-circle: 5px !important;
+  }  
+  content-search-handoff-ui {
+    --content-search-handoff-ui-background-color: white !important;
+    --content-search-handoff-ui-color: black !important;
+    --content-search-handoff-ui-fill: black !important;
+  }  
+}
+
+/*.personalizeButtonWrapper {display: none !important;}*/
+
+/* Change Icon and Wordmark on Private Window Home Page — pre-Nova version
 @-moz-document url(about:privatebrowsing){
   body {
     background-color: #4E268E;
@@ -81,7 +97,3 @@
   --content-search-handoff-ui-fill: black !important;
   }  
 }*/
-
-/*.personalizeButtonWrapper {display: none !important;}*/
-
-

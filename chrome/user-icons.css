@@ -24,7 +24,7 @@
 
 /* Keep History icon in the centre of a square box */
 #history-panelmenu {
-  padding: 0 2px 0 6px !important;
+  padding: 0 2px 0 4px !important;
 }
 
 /* Make Close Tab button bigger and red */
@@ -129,6 +129,7 @@ toolbar .toolbarbutton-1 {
   transform: scale(0.63) !important;
 }
 
+/* Change Secure/Insecure Icons */
 #trust-icon-container {
   &:where(.insecure) {
     list-style-image: url(icons/open-lock.svg) !important;
