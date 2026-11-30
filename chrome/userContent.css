@@ -1,5 +1,9 @@
 * {
   --page-nav-button-border-radius: 2px !important;
+  --button-border-radius: 2px !important;
+  --dialog-border-radius: 4px !important;
+  --input-border-radius: 2px !important;
+  --box-border-radius: 4px !important;
 }
 
 /* Change the logo on the New Tab pages */
@@ -57,11 +61,9 @@
 
 /* Change Private Window Home Page */
 @-moz-document url(about:privatebrowsing){
-  body {
-    --background-color-canvas: light-dark(var(--color-gray-0), #4E268E);
-  }  
   :root {
     --border-radius-circle: 5px !important;
+    --background-color-canvas: light-dark(var(--color-gray-0), #39265f) !important;
   }  
   content-search-handoff-ui {
     --content-search-handoff-ui-background-color: white !important;
