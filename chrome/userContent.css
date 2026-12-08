@@ -33,6 +33,7 @@
   }  
   .button-background {
     &.labelled {
+      --button-border-radius: 30px !important;
       background:  transparent !important;
       border-color: #886CE2 !important;
       color: black !important;
